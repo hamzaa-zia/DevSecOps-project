@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     stages {
-        stage('Checkout Verification') {
+        stage('Test') {
             steps {
                 echo 'Pipeline Triggered Successfully'
             }
